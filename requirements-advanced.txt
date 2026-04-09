@@ -1,0 +1,17 @@
+# Avançado (opcional)
+# Descomente as linhas abaixo para funcionalidades extras
+
+# Flow Fields performance
+# perlin-numpy
+
+# Animações GIF
+# imageio
+
+# Biblioteca generativa avançada
+# generativepy
+
+# Processing em Python
+# py5
+
+# Animações matemáticas
+# manim
